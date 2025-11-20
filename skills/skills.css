@@ -1,0 +1,89 @@
+/* Container styling for Skills sections */
+.skills-section,
+.technical-skills {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: #fafafa;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Section Title */
+.section-title {
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+/* Key Skills Grid */
+.skills-grid {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* Each Column for Skills */
+.skills-column {
+  flex: 1 1 45%;
+}
+
+.skills-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.skills-list li {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+/* Technical Skills Categories */
+.tech-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.tech-category {
+  flex: 1 1 30%;
+  padding: 15px;
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+.category-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.tech-items {
+  font-size: 15px;
+  color: #555;
+}
+.skills-column {
+  counter-reset: none;             /* stop counting skill-col */
+}
+
+/* Remove any ::before that was used to put numbers */
+.skills-column::before {
+  content: none !important;
+}
+
+/* Also for technical skill cards */
+.tech-category {
+  counter-reset: none;             /* stops counting tech-cat */
+}
+
+.tech-category::before {
+  content: none !important;
+}

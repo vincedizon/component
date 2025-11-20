@@ -1,0 +1,9 @@
+app-footer {
+  background: linear-gradient(135deg, #667eea, #764ba2); /* purple gradient */
+  color: #fff;
+  padding: 15px;
+  text-align: center;
+  font-weight: bold;
+  border-top: 2px solid #fff;
+  flex-shrink: 0;
+}

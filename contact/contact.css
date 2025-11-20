@@ -1,0 +1,42 @@
+/* Container styling for Contact section */
+.contact-section {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: #fafafa;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Section Title */
+.section-title {
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+/* Contact Details */
+.contact-details {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-item strong {
+  font-weight: bold;
+  color: #444;
+}
+
+.contact-item a {
+  color: #0077cc;
+  text-decoration: none;
+}
+
+.contact-item a:hover {
+  text-decoration: underline;
+}

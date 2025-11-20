@@ -1,0 +1,52 @@
+/* Container styling for all sections */
+.profile-section,
+.hire-section,
+.references-section {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: #fafafa;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* Section Titles */
+.section-title {
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+/* Profile Text */
+.profile-text {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #555;
+  text-align: justify;
+}
+
+/* Hire Me Text */
+.hire-text {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #444;
+  text-align: justify;
+}
+
+/* References List */
+.references-list p {
+  margin: 8px 0;
+  font-size: 16px;
+  color: #444;
+}
+
+.references-list a {
+  color: #0077cc;
+  text-decoration: none;
+}
+
+.references-list a:hover {
+  text-decoration: underline;
+}
